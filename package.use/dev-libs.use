@@ -1,4 +1,4 @@
 dev-libs/boost python
 dev-libs/libdbusmenu gtk3
 dev-libs/qtkeychain keyring
-dev-libs/uriparser doc
+dev-libs/uriparser -qt6
